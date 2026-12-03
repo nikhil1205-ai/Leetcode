@@ -20,7 +20,6 @@ class Solution {
                         map.put(neigh,(set=='A')? 'B' : 'A');
                         que.add(neigh);
                     }
-
                     
                 }
             }
